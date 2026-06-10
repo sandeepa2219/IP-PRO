@@ -1,0 +1,14 @@
+[
+  { "name": "Mango Tree", "price": 13 },
+  { "name": "Cherry Blossom", "price": 9 },
+  { "name": "Jackfruit Tree", "price": 15 },
+  { "name": "Neem Tree", "price": 8 },
+  { "name": "Mahogany Tree", "price": 20 },
+  { "name": "Banyan Tree", "price": 12 },
+  { "name": "Oak Tree", "price": 18 },
+  { "name": "Bamboo Grove", "price": 6 },
+  { "name": "Moringa Tree", "price": 10 },
+  { "name": "Apple Tree", "price": 11 },
+  { "name": "Pine Tree", "price": 14 },
+  { "name": "Peepal Tree", "price": 16 }
+]

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenEarth - Your Cart</title>
+    <link rel="icon" type="image/png" href="assets/Logo.webp">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="donate.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="assets/Logo.webp">
+            <h2><span class="green">Green</span><span class="earth">Earth</span></h2>
+        </div>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+            ☰
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="tree.html">Trees</a>
+            <a class="active" href="cart.html">Cart</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+             <a href="admin.html">Admin</a>
+        </div>
+
+        <a href="tree.html">
+            <button class="donate-btn">Donate Now</button>
+        </a>
+    </header>
+
+    <section class="hero">
+        <p>Home › Cart › Donate</p>
+        <h1>Your <span>Cart</span></h1>
+        <p>Complete your donation below.</p>
+    </section>
+
+    <section class="donate-section">
+        <div class="donate-grid">
+            <section class="form-card">
+                <h3>Complete Your Donation</h3>
+                <div class="donate-box">
+                    <span id="treeCount">Donating 0 trees</span>
+                    <span id="donateTotal">$0</span>
+                </div>
+
+                <form onsubmit="return confirmDonation()">
+                    <p><b>YOUR DETAILS</b></p>
+                    <div class="form-row">
+                        <input type="text" placeholder="First name" required>
+                        <input type="text" placeholder="Last name" required>
+                    </div>
+                    <input type="email" placeholder="Email address" required>
+
+                    <p><b>CARD DETAILS</b></p>
+                    <input type="text" placeholder="Name on card" required>
+                    <input type="number" placeholder="Card number" required>
+
+                    <div class="form-row">
+                        <input type="text" placeholder="MM/YY" required>
+                        <input type="text" placeholder="CVV" required>
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="button" class="back-btn" onclick="history.back()">← Back</button>
+                        <button type="button" class="donate-submit" onclick="window.location.href='confirmation.html'">
+                            Confirm Donation
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div id="summaryItems"></div>
+                <hr>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Processing fee</span>
+                    <span>FREE</span>
+                </div>
+                <div class="summary-row total">
+                    <strong>Total</strong>
+                    <strong id="total">$0</strong>
+                </div>
+                <div class="secure-info">
+                    <span>🔒 Secure Donation</span>
+                    <span>💳 Tax Deductible</span>
+                    <span>📍 GPS Tracked</span>
+                </div>
+            </div>
+        </div>
+    </section>
+<div class="faq-area">
+  <iframe src="faq.html"></iframe>
+</div>
+
+    <section class="contact-section">
+        <div class="contact-card">
+            <h3>Still have questions?</h3>
+            <p>We're here to help you on your planting journey.</p>
+            <button class="btn-contact" onclick="window.location.href='contact.html'">
+                Contact Us
+            </button>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>Ready to Make a <span>Difference?</span></h2>
+        <p>Browse our full collection of trees and find the perfect species.</p>
+        <div class="footer-btns">
+            <button class="btn-yellow">Browse All Trees ↗</button>
+            <a href="index.html" class="btn-outline">Back to Home</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="assets/Logo.webp">
+                <h3><span class="green">Green</span><span class="earth">Earth</span></h3>
+            </div>
+            <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy&terms.html">Privacy&Terms</a>
+      <a href="blog.html">Blog</a>
+            </div>
+            <div class="footer-social">
+                <img src="assets/instagram.svg">
+                <img src="assets/Telegram.svg">
+                <img src="assets/Facebook.svg">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 GreenEarth Initiative. All rights reserved.</p>
+            <p class="footer-stats">
+                <img src="assets/Seedling.png" class="footer-icon">
+                500,000+ trees planted worldwide
+            </p>
+        </div>
+    </footer>
+
+    <script src="donate.js"></script>
+
+</body>
+</html>
+<!-- Made by: Tamanna Islam Tanni | ID 0222420005101253--> 

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenEarth-Trees</title>
+
+<link rel="icon" type="image/png" href="assets/Logo.webp">
+<link rel="stylesheet" href="trees.css">
+
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+<div class="logo">
+<img src="assets/Logo.webp">
+<h2><span class="green">Green</span><span class="earth">Earth</span></h2>
+</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">
+☰
+</div>
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<a class="active" href="tree.html">Trees</a>
+<a href="cart.html">Cart</a>
+
+<a href="profile.html">Profile</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+ <a href="admin.html">Admin</a>
+</nav>
+
+<a href="tree.html">
+<button class="donate-btn">Donate Now</button>
+</a>
+
+</header>
+
+<section class="tree-hero">
+
+<div class="hero-text">
+
+<h1>Find Your Perfect <span>Tree</span></h1>
+
+<p>
+Every tree you plant is GPS-tracked and verified.
+Browse by category, find the right species, and make your donation count.
+</p>
+
+<input id="search" type="text" placeholder="Search trees by name or category...">
+
+</div>
+
+</section>
+
+
+<section class="tree-container">
+
+
+<div class="category-card">
+
+<h3 class="cat-title">🌿 Categories</h3>
+
+<ul class="cat-list">
+
+<li class="active" data-cat="all">
+<span>All Trees</span>
+<span class="count">12</span>
+</li>
+
+<li data-cat="fruit">
+<span>Fruit Trees</span>
+<span class="count">3</span>
+</li>
+
+<li data-cat="flower">
+<span>Flowering Trees</span>
+<span class="count">1</span>
+</li>
+
+<li data-cat="shade">
+<span>Shade Trees</span>
+<span class="count">2</span>
+</li>
+
+<li data-cat="medicinal">
+<span>Medicinal Trees</span>
+<span class="count">2</span>
+</li>
+
+<li data-cat="timber">
+<span>Timber Trees</span>
+<span class="count">2</span>
+</li>
+
+<li data-cat="evergreen">
+<span>Evergreen Trees</span>
+<span class="count">1</span>
+</li>
+
+<li data-cat="bamboo">
+<span>Bamboo</span>
+<span class="count">1</span>
+</li>
+
+<li data-cat="climber">
+<span>Climbers</span>
+</li>
+
+<li data-cat="aquatic">
+<span>Aquatic Plants</span>
+</li>
+
+</ul>
+
+<hr>
+
+</div>
+
+
+<div class="tree-area">
+
+
+
+<div class="tree-header">
+
+<p class="tree-count">Showing 12 trees</p>
+
+<div class="sort-box">
+<label>Sort:</label>
+
+<select id="sortSelect">
+<option value="default">Default</option>
+<option value="low">Price: Low to High</option>
+<option value="high">Price: High to Low</option>
+<option value="name">Name: A to Z</option>
+</select>
+
+</div>
+
+</div>
+
+
+<div class="tree-grid">
+
+
+<div class="tree-card"
+data-name="Mango Tree"
+data-price="13"
+data-img="assets/Mango Tree.avif"
+data-desc="A fast-growing tropical tree that produces sweet, juicy mangoes. Ideal for warm climates and provides excellent shade while bearing fruit for decades."
+data-climate="Tropical"
+data-growth="Fast"
+data-category="fruit">
+<div class="tree-img">
+<img src="assets/Mango Tree.avif">
+<span class="badge">FRUIT TREE</span>
+<span class="price">$13.00</span>
+</div>
+<div class="tree-info">
+<h3>Mango Tree</h3>
+<p class="tree-meta">🌍 Tropical • ⚡ Fast</p>
+<p class="tree-desc">A fast-growing tropical tree that produces sweet, juicy mangoes. Ideal for warm climates and provides excellent shade while bearing fruit for decades.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+
+<div class="tree-card"
+data-name="Cherry Blossom"
+data-price="9"
+data-img="assets/Cherry Blossoms.webp"
+data-desc="Iconic Japanese flowering tree known for spectacular spring blooms. A symbol of renewal and ephemeral beauty, perfect for parks and gardens."
+data-climate="Temperate"
+data-growth="Moderate"
+data-category="flower">
+<div class="tree-img">
+<img src="assets/Cherry Blossoms.webp">
+<span class="badge">FLOWERING</span>
+<span class="price">$9.00</span>
+</div>
+<div class="tree-info">
+<h3>Cherry Blossom</h3>
+<p class="tree-meta">🌸 Temperate • 🌿 Moderate</p>
+<p class="tree-desc">Iconic Japanese flowering tree known for spectacular spring blooms. A symbol of renewal and ephemeral beauty, perfect for parks and gardens.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+
+<div class="tree-card"
+data-name="Jackfruit Tree"
+data-price="15"
+data-img="assets/Jackfruit Tree.jpg"
+data-desc="A large tropical tree producing the world's largest fruit. Provides food, timber, and shade for communities across Southeast Asia and Africa."
+data-climate="Tropical"
+data-growth="Moderate"
+data-category="fruit">
+<div class="tree-img">
+<img src="assets/Jackfruit Tree.jpg">
+<span class="badge">FRUIT TREE</span>
+<span class="price">$15.00</span>
+</div>
+<div class="tree-info">
+<h3>Jackfruit Tree</h3>
+<p class="tree-meta">🌍 Tropical • 🌿 Moderate</p>
+<p class="tree-desc">A large tropical tree producing the world's largest fruit. Provides food, timber, and shade for communities across Southeast Asia and Africa.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+<div class="tree-card"
+data-name="Neem Tree"
+data-price="8"
+data-img="assets/Neem Tree.jpg"
+data-desc="A fast-growing tree with powerful medicinal properties. Used for centuries in Ayurvedic medicine. Drought-resistant and excellent for arid regions.
+
+"
+data-climate="Arid"
+data-growth="Fast"
+data-category="medicinal">
+<div class="tree-img">
+<img src="assets/Neem Tree.jpg">
+<span class="badge">MEDICINAL</span>
+<span class="price">$8.00</span>
+</div>
+<div class="tree-info">
+<h3>Neem Tree</h3>
+<p class="tree-meta">🌿 Arid • ⚡ Fast</p>
+<p class="tree-desc">A fast-growing tree with powerful medicinal properties. Used for centuries in Ayurvedic medicine. Drought-resistant and excellent for arid regions.
+
+</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+<div class="tree-card"
+data-name="Mahogany Tree"
+data-price="20"
+data-img="assets/Mahogany Tree.jpg"
+data-desc="Premium hardwood timber tree that sequesters significant carbon. A long-term investment in both economy and ecology for tropical regions."
+data-climate="Tropical"
+data-growth="Slow"
+data-category="timber">
+<div class="tree-img">
+<img src="assets/Mahogany Tree.jpg">
+<span class="badge">TIMBER</span>
+<span class="price">$20.00</span>
+</div>
+<div class="tree-info">
+<h3>Mahogany Tree</h3>
+<p class="tree-meta">🌍 Tropical • 🐢 Slow</p>
+<p class="tree-desc">Premium hardwood timber tree that sequesters significant carbon. A long-term investment in both economy and ecology for tropical regions.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+
+<div class="tree-card"
+data-name="Banyan Tree"
+data-price="12"
+data-img="assets/Banyan Tree.webp"
+data-desc="The national tree of India, known for its massive canopy that can shade entire communities. Home to hundreds of bird species and insects."
+data-climate="Tropical"
+data-growth="Moderate"
+data-category="shade">
+<div class="tree-img">
+<img src="assets/Banyan Tree.webp">
+<span class="badge">SHADE TREE</span>
+<span class="price">$12.00</span>
+</div>
+<div class="tree-info">
+<h3>Banyan Tree</h3>
+<p class="tree-meta">🌍 Tropical • 🌿 Moderate</p>
+<p class="tree-desc">The national tree of India, known for its massive canopy that can shade entire communities. Home to hundreds of bird species and insects.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+
+<div class="tree-card"
+data-name="Oak Tree"
+data-price="18"
+data-img="assets/Oak Tree.jpg"
+data-desc="A majestic hardwood tree that lives for centuries. Provides critical habitat for wildlife and produces acorns that feed deer, squirrels, and birds."
+data-climate="Temperate"
+data-growth="Slow"
+data-category="timber">
+<div class="tree-img">
+<img src="assets/Oak Tree.jpg">
+<span class="badge">TIMBER</span>
+<span class="price">$18.00</span>
+</div>
+<div class="tree-info">
+<h3>Oak Tree</h3>
+<p class="tree-meta">🌤 Temperate • 🐢 Slow</p>
+<p class="tree-desc">A majestic hardwood tree that lives for centuries. Provides critical habitat for wildlife and produces acorns that feed deer, squirrels, and birds.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+
+<div class="tree-card"
+data-name="Bamboo Grove"
+data-price="6"
+data-img="assets/Bamboo Grove.jpg"
+data-desc="The world's fastest-growing plant. Sequesters CO2 35% more efficiently than trees. Provides food, building material, and prevents soil erosion."
+data-climate="Subtropical"
+data-growth="Fast"
+data-category="bamboo">
+<div class="tree-img">
+<img src="assets/Bamboo Grove.jpg">
+<span class="badge">BAMBOO</span>
+<span class="price">$6.00</span>
+</div>
+<div class="tree-info">
+<h3>Bamboo Grove</h3>
+<p class="tree-meta">🌿 Subtropical • ⚡ Fast</p>
+<p class="tree-desc">The world's fastest-growing plant. Sequesters CO2 35% more efficiently than trees. Provides food, building material, and prevents soil erosion.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+<div class="tree-card"
+data-name="Moringa Tree"
+data-price="10"
+data-img="assets/Moringa Tree.jpg"
+data-desc="Called the 'miracle tree' — every part is edible and medicinal. Grows rapidly even in poor soil conditions. A lifeline for food-insecure communities."
+data-climate="Tropical"
+data-growth="Fast"
+data-category="medicinal">
+<div class="tree-img">
+<img src="assets/Moringa Tree.jpg">
+<span class="badge">MEDICINAL</span>
+<span class="price">$10.00</span>
+</div>
+<div class="tree-info">
+<h3>Moringa Tree</h3>
+<p class="tree-meta">🌍 Tropical • ⚡ Fast</p>
+<p class="tree-desc">Called the 'miracle tree' — every part is edible and medicinal. Grows rapidly even in poor soil conditions. A lifeline for food-insecure communities.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+<div class="tree-card"
+data-name="Apple Tree"
+data-price="11"
+data-img="assets/Apple.jpeg"
+data-desc="“A productive fruit tree known for its sweet and crisp apples. Perfect for orchards and garden landscapes. Supports local ecosystems, attracts pollinators, and contributes to sustainable food production.”"
+data-climate="Temperate"
+data-growth="Moderate"
+data-category="fruit">
+<div class="tree-img">
+<img src="assets/Apple.jpeg">
+<span class="badge">FRUIT TREE</span>
+<span class="price">$11.00</span>
+</div>
+<div class="tree-info">
+<h3>Apple Tree</h3>
+<p class="tree-meta">🌤 Temperate • 🌿 Moderate</p>
+<p class="tree-desc">“A productive fruit tree known for its sweet and crisp apples. Perfect for orchards and garden landscapes. Supports local ecosystems, attracts pollinators, and contributes to sustainable food production.”</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+
+<div class="tree-card"
+data-name="Pine Tree"
+data-price="14"
+data-img="assets/Pine.jpg"
+data-desc="An evergreen conifer that stays green year-round. Excellent for reforestation of mountain slopes, wind barriers, and carbon sequestration."
+data-climate="Cold"
+data-growth="Slow"
+data-category="evergreen">
+<div class="tree-img">
+<img src="assets/Pine.jpg">
+<span class="badge">EVERGREEN</span>
+<span class="price">$14.00</span>
+</div>
+<div class="tree-info">
+<h3>Pine Tree</h3>
+<p class="tree-meta">❄ Cold • 🐢 Slow</p>
+<p class="tree-desc">An evergreen conifer that stays green year-round. Excellent for reforestation of mountain slopes, wind barriers, and carbon sequestration.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+
+<div class="tree-card"
+data-name="Peepal Tree"
+data-price="16"
+data-img="assets/Peepal.webp"
+data-desc="A majestic tree valued for its ecological and cultural importance. Excellent for improving air quality, providing shade, and supporting birds and biodiversity."
+data-climate="Tropical"
+data-growth="Moderate"
+data-category="shade">
+<div class="tree-img">
+<img src="assets/Peepal.webp">
+<span class="badge">SHADE TREE</span>
+<span class="price">$16.00</span>
+</div>
+<div class="tree-info">
+<h3>Peepal Tree</h3>
+<p class="tree-meta">🌍 Tropical • 🌿 Moderate</p>
+<p class="tree-desc">A majestic tree valued for its ecological and cultural importance. Excellent for improving air quality, providing shade, and supporting birds and biodiversity.</p>
+<div class="tree-buttons">
+<button class="cart-btn">+ Add to Cart</button>
+<button class="details-btn">Details</button>
+</div>
+</div>
+</div>
+
+</div>
+
+
+<div class="tree-modal" id="treeModal">
+
+<div class="tree-modal-content">
+
+<span class="close-btn" id="closeModal">✖</span>
+
+<img id="modalImg">
+
+<div class="modal-body">
+
+<div class="modal-header">
+
+<div>
+<h2 id="modalTitle"></h2>
+<p class="modal-sub">Fruit Trees</p>
+</div>
+
+<h3 id="modalPrice"></h3>
+
+</div>
+
+<p id="modalDesc"></p>
+
+<div class="modal-grid">
+
+<div class="info-box">
+<span>CLIMATE</span>
+<p id="modalClimate"></p>
+</div>
+
+<div class="info-box">
+<span>GROWTH RATE</span>
+<p id="modalGrowth"></p>
+</div>
+
+<div class="info-box">
+<span>CATEGORY</span>
+<p id="modalCategory"></p>
+</div>
+<div class="info-box">
+<span>PRICE</span>
+<p id="modalPriceBox"></p>
+</div>
+
+</div>
+
+<div class="modal-buttons">
+
+<button class="cart-btn">+ Add to Cart</button>
+<button class="view-cart-btn" onclick="goToCart()">View Cart</button>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<div class="pagination">
+
+<button class="page-btn blur" id="prev"><</button>
+
+<button class="page-btn active" data-page="1">1</button>
+
+<button class="page-btn" data-page="2">2</button>
+
+<button class="page-btn" id="next">></button>
+
+</div>
+
+<button id="loadTrees">Load Trees (AJAX)</button>
+<div id="treeData"></div>
+</section>
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-logo">
+<img src="assets/Logo.webp">
+<h3><span class="green">Green</span><span class="earth">Earth</span></h3>
+</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<div class="footer-links">
+  <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy&terms.html">Privacy&Terms</a>
+      <a href="blog.html">Blog</a>
+</div>
+
+<div class="footer-social">
+<img src="assets/instagram.svg">
+<img src="assets/Telegram.svg">
+<img src="assets/Facebook.svg">
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>© 2026 GreenEarth Initiative. All rights reserved.</p>
+
+<p class="footer-stats">
+<img src="assets/Seedling.png" class="footer-icon">
+500,000+ trees planted worldwide
+</p>
+
+</div>
+
+</footer>
+
+</body>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="ajax.js"></script>
+<script src="xml.js"></script>
+<script src="tree.js"></script>
+</html>
+<!-- Made by: Tamanna Islam Tanni | ID 0222420005101253--> 

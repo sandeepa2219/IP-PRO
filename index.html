@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Earth</title>
+<link rel="icon" type="image/png" href="assets/Logo.webp">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+<header class="navbar">
+
+<div class="logo">
+<img src="assets/Logo.webp">
+<h2><span class="green">Green</span><span class="earth">Earth</span></h2>
+</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<div class="nav-links" id="navLinks">
+<a class="active" href="index.html">Home</a>
+<a href="tree.html">Trees</a>
+<a href="cart.html">Cart</a>
+
+<a href="profile.html">Profile</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+<a href="admin.html">Admin</a>
+</nav>
+<a href="tree.html">
+<button class="donate-btn">Donate Now</button>
+</a>
+
+</header>
+
+
+
+<section class="hero">
+
+<div class="hero-content">
+
+
+
+<h1>
+Plant a Tree,<br>
+<span>Heal</span> the Earth
+</h1>
+
+<p class="hero-text">
+Join millions of changemakers planting verified trees worldwide.
+Every tree you plant fights climate change and supports local communities.
+</p>
+
+<button class="plant-btn" onclick="goToDonate()">Plant a Tree Today</button>
+
+<div class="hero-stats">
+
+<div class="stat-card">
+<img src="assets/Tree.png" class="stat-icon">
+<h2>500K+</h2>
+<p>Trees Planted</p>
+</div>
+
+<div class="stat-card">
+<img src="assets/Shake.webp" class="stat-icon">
+<h2>120+</h2>
+<p>Communities Helped</p>
+</div>
+
+<div class="stat-card">
+<img src="assets/Earth.jpg" class="stat-icon">
+<h2>30+</h2>
+<p>Countries Reached</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="trees">
+
+<p class="tree-top">OUR COLLECTION</p>
+<h2>Choose Your Trees</h2>
+<p class="tree-sub">
+Browse our curated selection of trees — each one makes a real difference.
+</p>
+<div class="tree-filter">
+<button class="active" data-filter="all">All Trees</button>
+<button data-filter="fruit">Fruit Trees</button>
+<button data-filter="flower">Flowering Trees</button>
+<button data-filter="shade">Shade Trees</button>
+<button data-filter="medicinal">Medicinal Trees</button>
+<button data-filter="timber">Timber Trees</button>
+<button data-filter="evergreen">Evergreen Trees</button>
+</div>
+
+<div class="tree-container">
+
+
+<div class="tree-card" data-category="fruit">
+<div class="tree-img">
+<img src="assets/Mango Tree.avif">
+<span class="tree-type">FRUIT TREE</span>
+<span class="tree-price">$13.00</span>
+</div>
+
+<h3>Mango Tree</h3>
+<p>A fast‑growing tropical tree that produces sweet juicy mangoes.</p>
+
+<div class="tree-bottom">
+<h4>$13.00 <span>/ tree</span></h4>
+<button class="cart-btn"
+onclick="addToCart('Mango Tree',13,'assets/Mango Tree.avif','A fast‑growing tropical tree that produces sweet juicy mangoes.',this)">
++ Add to Cart
+</button>
+</div>
+</div>
+
+
+<div class="tree-card" data-category="flower">
+<div class="tree-img">
+<img src="assets/Cherry Blossoms.webp">
+<span class="tree-type">FLOWERING</span>
+<span class="tree-price">$9.00</span>
+</div>
+
+<h3>Cherry Blossom</h3>
+<p>Iconic Japanese flowering tree known for spring blooms.</p>
+
+<div class="tree-bottom">
+<h4>$9.00 <span>/ tree</span></h4>
+<button class="cart-btn"
+onclick="addToCart('Cherry Blossom',9,'assets/Cherry Blossoms.webp','Iconic Japanese flowering tree known for spring blooms.',this)">
++ Add to Cart
+</button>
+</div>
+</div>
+
+
+<div class="tree-card" data-category="fruit">
+<div class="tree-img">
+<img src="assets/Jackfruit Tree.jpg">
+<span class="tree-type">FRUIT TREE</span>
+<span class="tree-price">$15.00</span>
+</div>
+
+<h3>Jackfruit Tree</h3>
+<p>A large tropical tree producing the world's largest fruit.</p>
+
+<div class="tree-bottom">
+<h4>$15.00 <span>/ tree</span></h4>
+<button class="cart-btn"
+onclick="addToCart('Jackfruit Tree',15,'assets/Jackfruit Tree.jpg','A large tropical tree producing the worlds largest fruit.',this)">
++ Add to Cart
+</button>
+</div>
+</div>
+
+<div class="tree-card" data-category="medicinal">
+<div class="tree-img">
+<img src="assets/Neem Tree.jpg">
+<span class="tree-type">MEDICINAL</span>
+<span class="tree-price">$8.00</span>
+</div>
+
+<h3>Neem Tree</h3>
+<p>A fast‑growing medicinal tree used for centuries.</p>
+
+<div class="tree-bottom">
+<h4>$8.00 <span>/ tree</span></h4>
+<button class="cart-btn"
+onclick="addToCart('Neem Tree',8,'assets/Neem Tree.jpg','A fast-growing medicinal tree used for centuries.',this)">
++ Add to Cart
+</button>
+</div>
+</div>
+
+<div class="tree-card" data-category="timber">
+<div class="tree-img">
+<img src="assets/Mahogany Tree.jpg">
+<span class="tree-type">TIMBER</span>
+<span class="tree-price">$20.00</span>
+</div>
+
+<h3>Mahogany Tree</h3>
+<p>Premium hardwood tree used worldwide.</p>
+
+<div class="tree-bottom">
+<h4>$20.00 <span>/ tree</span></h4>
+<button class="cart-btn"
+onclick="addToCart('Mahogany Tree',20,'assets/Mahogany Tree.jpg','Premium hardwood tree used worldwide.',this)">
++ Add to Cart
+</button>
+</div>
+</div>
+
+
+<div class="tree-card" data-category="shade">
+<div class="tree-img">
+<img src="assets/Banyan Tree.webp">
+<span class="tree-type">SHADE TREE</span>
+<span class="tree-price">$12.00</span>
+</div>
+
+<h3>Banyan Tree</h3>
+<p>Massive canopy tree providing shade and ecosystem support.</p>
+
+<div class="tree-bottom">
+<h4>$12.00 <span>/ tree</span></h4>
+<button class="cart-btn"
+onclick="addToCart('Banyan Tree',12,'assets/Banyan Tree.webp','Massive canopy tree providing shade and ecosystem support.',this)">
++ Add to Cart
+</button>
+</div>
+</div>
+
+</div>
+
+<div class="view-btn">
+<a href="tree.html">
+<button class="view-all-btn">View All Trees →</button>
+</a>
+</div>
+
+<script src="js/script.js"></script>
+
+</section>
+
+
+
+<section class="about">
+
+<div class="about-img">
+
+<img src="assets/About.png" alt="Tree Plantation">
+
+<div class="about-card">
+<h2>380M+</h2>
+<p>Trees planted since 2010</p>
+</div>
+
+</div>
+
+<div class="about-text">
+
+<p class="about-top">ABOUT THE CAMPAIGN</p>
+
+<h2>
+A Global Mission to <span>Restore Nature</span>
+</h2>
+
+<p class="about-desc">
+Green Earth is a global tree plantation initiative dedicated to
+fighting climate change. Since our start, we've planted over
+380,037 trees worldwide, creating habitats for wildlife and
+combating global warming.
+</p>
+
+<ul>
+
+<li>✔ Restoration of natural habitats</li>
+<li>✔ Only sourced, high‑quality saplings</li>
+<li>✔ Support for local communities</li>
+<li>✔ Full GPS‑tracked planting verification</li>
+
+</ul>
+
+<button class="join-btn">
+Join the Movement 🌿
+</button>
+
+</div>
+
+</section>
+
+
+<section class="impact">
+
+<h2>Our Impact</h2>
+<p class="impact-sub">Numbers that tell the story of real change</p>
+
+<div class="impact-container">
+
+<div class="impact-box">
+<img src="assets/Tree.png" class="impact-icon">
+<h1>500K+</h1>
+<h3>Trees Planted</h3>
+<p>Across 30+ countries</p>
+</div>
+
+<div class="impact-box">
+<img src="assets/Shake.webp" class="impact-icon">
+<h1>120+</h1>
+<h3>Communities Involved</h3>
+<p>Local partnerships</p>
+</div>
+
+<div class="impact-box">
+<img src="assets/Earth.jpg" class="impact-icon">
+<h1>30+</h1>
+<h3>Countries Reached</h3>
+<p>Global impact</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="donate">
+
+  <div id="donate-text">
+    <p id="small-text">Take Action Now</p>
+    <h2>Plant a Tree <i>Today</i></h2>
+    <p>
+      Just send your name and email to get started. Your tree donation helps fight deforestation
+      and supports a healthy planet for future generations.
+    </p>
+
+    <div class="donate-info">
+      <img src="assets/seedling.png" alt="seedling">
+
+      <div class="donate-text-line">
+        <span>Starting from $8/tree</span>
+        <p>100% of funds go to verified planting programs</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="donate-form">
+    <h3>Donate Now</h3>
+
+    <input type="text" placeholder="Your Name *" required>
+    <input type="email" placeholder="Email Address *" required>
+
+    <select>
+      <option>1 Tree</option>
+      <option>5 Trees</option>
+      <option>10 Trees</option>
+    </select>
+
+    <button onclick="window.location.href='tree.html'">
+      🌱 Donate Now
+    </button>
+
+    <p class="secure-text">
+      Secure donation. 100% goes to verified tree planting.
+    </p>
+  </div>
+
+</section>
+
+
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-logo">
+      <img src="assets/Logo.webp" alt="Logo">
+      <h3><span class="green">Green</span><span class="earth">Earth</span></h3>
+    </div>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy&terms.html">Privacy&Terms</a>
+      <a href="blog.html">Blog</a>
+    </div>
+
+    <div class="footer-social">
+      <img src="assets/instagram.svg" alt="Instagram">
+      <img src="assets/Telegram.svg" alt="Telegram">
+      <img src="assets/Facebook.svg" alt="Facebook">
+    </div>
+
+  </div>
+
+   <div class="footer-bottom">
+  <p class="footer-copyright">
+    © 2026 GreenEarth Initiative. All rights reserved.
+  </p>
+  <p class="footer-stats">
+  <img src="assets/Seedling.png" class="footer-icon">
+  500,000+ trees planted worldwide
+</p>
+</div>
+
+</footer>
+</body>
+</html>
+<!-- Made by: Sandeepa Debnath | ID 0222420005101269-->

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenEarth - Your Cart</title>
+    <link rel="icon" type="image/png" href="assets/Logo.webp">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="confirmation.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="assets/Logo.webp">
+            <h2><span class="green">Green</span><span class="earth">Earth</span></h2>
+        </div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="tree.html">Trees</a>
+            <a class="active" href="cart.html">Cart</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="admin-login.html">Admin</a>
+        </div>
+        <a href="tree.html">
+            <button class="donate-btn">Donate Now</button>
+        </a>
+    </header>
+
+    <section class="confirm-hero">
+        <h1>🌱 Thank You!</h1>
+        <p>Your donation is confirmed and trees are on their way.</p>
+    </section>
+
+    <div class="confirm-card">
+        <h2>Donation Confirmed!</h2>
+        <p>
+            A tax receipt has been sent to your email. GPS coordinates and planting photos will follow within 30 days.
+        </p>
+        <div class="status-box">
+            <div>📧 Receipt emailed</div>
+            <div>📍 GPS tracking active</div>
+            <div>🌱 Planting in 2–4 weeks</div>
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button onclick="window.location.href='tree.html'">
+            Donate More Trees
+        </button>
+        <button onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="assets/Logo.webp">
+                <h3><span class="green">Green</span><span class="earth">Earth</span></h3>
+            </div>
+            <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy&terms.html">Privacy&Terms</a>
+      <a href="blog.html">Blog</a>
+            </div>
+            <div class="footer-social">
+                <img src="assets/instagram.svg">
+                <img src="assets/Telegram.svg">
+                <img src="assets/Facebook.svg">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 GreenEarth Initiative. All rights reserved.</p>
+            <p class="footer-stats">
+                <img src="assets/Seedling.png" class="footer-icon">
+                500,000+ trees planted worldwide
+            </p>
+        </div>
+    </footer>
+
+    <script src="confirmation.js"></script>
+
+</body>
+</html>
+<!-- Made by: Ripon Ghosh | ID 0222420005101241-->

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenEarth - Your Cart</title>
+    <link rel="icon" type="image/png" href="assets/Logo.webp">
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="assets/Logo.webp">
+                <h2><span class="green">Green</span><span class="earth">Earth</span></h2>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="tree.html">Trees</a>
+                <a class="active" href="cart.html">Cart</a>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <a href="admin.html">Admin</a>
+            </div>
+
+            <a href="tree.html">
+                <button class="donate-btn">Donate Now</button>
+            </a>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Your <span>Cart</span></h1>
+            <p>Review your selected trees before planting.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="empty-cart">
+            <div class="cart-illustration">
+                <img src="assets/Cart.png" alt="Empty Cart">
+            </div>
+            <h2>Your cart is empty</h2>
+            <p>
+                Every tree makes a difference. Browse our collection and start your planting journey today.
+            </p>
+            <button class="btn-yellow" onclick="window.location.href='tree.html'">
+                Browse Trees
+            </button>
+        </section>
+
+        <section class="cart-layout">
+            <div class="cart-left">
+                <h2>Cart Items (<span id="cartCount">0</span>)</h2>
+                <div id="cartItems"></div>
+            </div>
+
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div id="summaryItems"></div>
+                <hr>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Processing fee</span>
+                    <span>FREE</span>
+                </div>
+
+                <div class="promo-section">
+                    <label class="promo-label">Promo Code</label>
+                    <div class="promo-box">
+                        <input type="text" id="promoInput" placeholder="Enter code (GREEN10)">
+                        <button onclick="applyPromo()">Apply</button>
+                    </div>
+                </div>
+
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="total">$0</span>
+                </div>
+
+                <div class="btn-center">
+                    <button class="donate-btn-big" onclick="window.location.href='donate.html'">
+                        Donate & Plant Now
+                    </button>
+                </div>
+
+                <div class="secure-info">
+                    <span>🔒 Secure Donation</span>
+                    <span>💳 Tax Deductible</span>
+                    <span>📍 GPS Tracked</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="assets/Logo.webp">
+                <h3><span class="green">Green</span><span class="earth">Earth</span></h3>
+            </div>
+            <div class="footer-links">
+                  <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy&terms.html">Privacy&Terms</a>
+      <a href="blog.html">Blog</a>
+            </div>
+            <div class="footer-social">
+                <img src="assets/instagram.svg">
+                <img src="assets/Telegram.svg">
+                <img src="assets/Facebook.svg">
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 GreenEarth Initiative. All rights reserved.</p>
+            <p class="footer-stats">
+                <img src="assets/Seedling.png" class="footer-icon">
+                500,000+ trees planted worldwide
+            </p>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+
+</body>
+</html>
+<!-- Made by: Ripon Ghosh | ID 0222420005101241--> 

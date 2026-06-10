@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<trees>
+
+    <tree>
+        <id>1</id>
+        <name>Mango</name>
+        <price>13</price>
+        <category>Fruit</category>
+    </tree>
+
+    <tree>
+        <id>2</id>
+        <name>Cherry Blossom</name>
+        <price>9</price>
+        <category>Flower</category>
+    </tree>
+
+    <tree>
+        <id>3</id>
+        <name>Jackfruit</name>
+        <price>15</price>
+        <category>Fruit</category>
+    </tree>
+
+    <tree>
+        <id>4</id>
+        <name>Neem</name>
+        <price>8</price>
+        <category>Medicinal</category>
+    </tree>
+
+    <tree>
+        <id>5</id>
+        <name>Mahogany</name>
+        <price>20</price>
+        <category>Wood</category>
+    </tree>
+
+    <tree>
+        <id>6</id>
+        <name>Banyan</name>
+        <price>12</price>
+        <category>Shade</category>
+    </tree>
+
+    <tree>
+        <id>7</id>
+        <name>Oak</name>
+        <price>18</price>
+        <category>Wood</category>
+    </tree>
+
+    <tree>
+        <id>8</id>
+        <name>Bamboo</name>
+        <price>6</price>
+        <category>Grass</category>
+    </tree>
+
+    <tree>
+        <id>9</id>
+        <name>Moringa</name>
+        <price>10</price>
+        <category>Medicinal</category>
+    </tree>
+
+    <tree>
+        <id>10</id>
+        <name>Apple</name>
+        <price>11</price>
+        <category>Fruit</category>
+    </tree>
+
+    <tree>
+        <id>11</id>
+        <name>Pine</name>
+        <price>14</price>
+        <category>Evergreen</category>
+    </tree>
+
+    <tree>
+        <id>12</id>
+        <name>Peepal</name>
+        <price>16</price>
+        <category>Religious</category>
+    </tree>
+
+</trees>
+//<-- Made by: Tamanna Islam Tanni | ID 0222420005101253--> 

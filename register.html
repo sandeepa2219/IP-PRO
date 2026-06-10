@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenEarth-Join GreenEarth</title>
+<link rel="icon" type="image/png" href="assets/Logo.webp">
+<link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+<img src="assets/Logo.webp">
+<h2><span class="green">Green</span><span class="earth">Earth</span></h2>
+</div>
+
+<div class="menu-toggle" id="menuBtn">☰</div>
+
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<a href="tree.html">Trees</a>
+<a href="cart.html">Cart</a>
+<a href="profile.html">Profile</a>
+<a href="login.html">Login</a>
+<a class="active" href="register.html">Register</a>
+ <a href="admin.html">Admin</a>
+</div>
+
+<a href="tree.html">
+<button class="donate-btn">Donate Now</button>
+</a>
+
+</header>
+
+<section class="register-section">
+
+<div class="register-card">
+
+<div class="icon">+</div>
+
+<h1>Join GreenEarth</h1>
+<p>Create your free account and start planting</p>
+
+<label>Full name</label>
+<input type="text" placeholder="Jane Smith">
+
+<label>Email address</label>
+<input type="email" placeholder="you@example.com">
+
+<label>Password</label>
+<div class="password-box">
+<input id="password" type="password" maxlength="8" placeholder="Enter 8 character password">
+<span class="eye" onclick="togglePass()">👁</span>
+</div>
+<p id="passMsg"></p>
+
+<label>Confirm password</label>
+<div class="password-box">
+<input id="confirmPassword" type="password" maxlength="8" placeholder="Confirm password">
+<span class="eye" onclick="togglePass2()">👁</span>
+</div>
+<p id="confirmMsg"></p>
+
+<button class="create-btn">Create Account</button>
+
+<div class="divider">
+<span></span>
+<p>or</p>
+<span></span>
+</div>
+
+<p class="signin">
+Already have an account?
+<a href="login.html">Sign in</a>
+</p>
+
+<p class="dashboard">
+<a href="index.html">Go to Account Dashboard</a>
+</p>
+
+<p class="terms">
+By creating an account, you agree to our
+<a href="#">Terms</a> and <a href="#">Privacy Policy</a>.
+</p>
+
+<div id="successMsg" class="success-msg">
+✔ Account Created Successfully
+</div>
+
+</div>
+</section>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-logo">
+<img src="assets/Logo.webp">
+<h3><span class="green">Green</span><span class="earth">Earth</span></h3>
+</div>
+
+<div class="footer-links">
+  <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy&terms.html">Privacy&Terms</a>
+      <a href="blog.html">Blog</a>
+</div>
+
+<div class="footer-social">
+<img src="assets/instagram.svg">
+<img src="assets/Telegram.svg">
+<img src="assets/Facebook.svg">
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>© 2026 GreenEarth Initiative. All rights reserved.</p>
+
+<p class="trees">🌱 500,000+ trees planted worldwide</p>
+
+</div>
+
+</footer>
+
+<script src="register.js"></script>
+
+</body>
+
+</html>
+<!-- Made by: Sandeepa Debnath | ID 0222420005101269-->

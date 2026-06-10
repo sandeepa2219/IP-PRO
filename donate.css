@@ -1,0 +1,649 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#eef3ee;
+}
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:25px 80px;
+box-sizing:border-box;
+z-index:1000;
+color:white;
+}
+
+.navbar.scrolled{
+background:white;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.navbar.scrolled .logo .green{
+color:#2d5a27;
+}
+
+.navbar.scrolled .nav-links a{
+color:#2d5a27;
+}
+
+.navbar.scrolled .nav-links .active{
+background:#2d5a27;
+color:white;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:35px;
+}
+
+.logo h2{
+font-size:22px;
+font-weight:700;
+}
+
+.green{
+color:white;
+}
+
+.earth{
+color:#fbc02d;
+}
+
+.nav-links a{
+margin:0 15px;
+text-decoration:none;
+color:white;
+font-weight:400;
+padding:8px 16px;
+border-radius:20px;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+background:#969896;
+}
+
+.nav-links .active{
+background:#58944f;
+}
+
+.navbar .donate-btn{
+background:#fbc02d;
+border:none;
+padding:8px 18px;
+border-radius:25px;
+font-weight:600;
+font-size:14px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.navbar .donate-btn:hover{
+background:#e6b800;
+transform:scale(1.05);
+box-shadow:0 5px 12px rgba(0,0,0,0.2);
+}
+
+.hero{
+background:linear-gradient(135deg,#1b5e20,#4caf50);
+color:white;
+padding:140px 90px 140px;
+}
+
+.hero h1{
+font-size:42px;
+margin:10px 0;
+}
+
+.hero span{
+color:#ffc107;
+}
+
+.hero p{
+opacity:0.9;
+}
+
+.donate-section{
+margin-top:-80px;
+padding:40px 90px;
+}
+
+.donate-grid{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:30px;
+max-width:1200px;
+margin:auto;
+align-items:start;
+}
+
+.form-card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.form-card h3{
+color:#2e7d32;
+margin-bottom:15px;
+}
+
+.donate-box{
+background:#e8f5e9;
+padding:15px;
+border-radius:8px;
+display:flex;
+justify-content:space-between;
+margin-bottom:20px;
+font-weight:600;
+color:#2e7d32;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-top:10px;
+border-radius:8px;
+border:1px solid #cfd8dc;
+font-size:14px;
+}
+
+.form-row{
+display:flex;
+gap:15px;
+}
+
+.btn-group{
+display:flex;
+gap:15px;
+margin-top:25px;
+}
+
+.back-btn{
+flex:1;
+padding:10px 18px;
+border-radius:25px;
+border:1px solid #2e7d32;
+background:white;
+cursor:pointer;
+font-size:14px;
+max-width:120px;
+}
+
+.donate-submit{
+flex:3;
+padding:14px;
+border-radius:25px;
+border:none;
+background:#ffc107;
+font-weight:bold;
+cursor:pointer;
+font-size:16px;
+}
+
+.donate-submit:hover{
+background:#ffb300;
+}
+
+.order-summary{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+height:fit-content;
+}
+
+.order-summary h3{
+color:#2e7d32;
+margin-bottom:20px;
+}
+
+.summary-row{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+color:#444;
+font-size:15px;
+}
+
+.summary-row.total{
+font-weight:bold;
+font-size:18px;
+color:#2e7d32;
+margin-top:10px;
+}
+
+.secure-info{
+display:flex;
+justify-content:space-between;
+font-size:13px;
+color:#666;
+margin-top:12px;
+}
+
+.faq{
+margin-top:80px;
+margin-bottom:80px;
+text-align:center;
+}
+
+.section-subtitle{
+color:#7ab372;
+letter-spacing:1px;
+font-size:12px;
+font-weight:bold;
+}
+
+.section-title{
+color:#2d5a27;
+margin:10px 0 30px;
+}
+
+.faq-card{
+background:white;
+border:1px solid #e0e0e0;
+border-radius:12px;
+text-align:left;
+max-width:800px;
+margin:auto;
+overflow:hidden;
+}
+
+summary{
+padding:20px;
+list-style:none;
+display:flex;
+justify-content:space-between;
+align-items:center;
+cursor:pointer;
+font-weight:bold;
+color:#444;
+}
+
+.toggle-icon{
+background:#2d5a27;
+color:white;
+width:24px;
+height:24px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+}
+
+.faq-content{
+padding:0 20px 20px;
+color:#666;
+line-height:1.6;
+}
+.faq-area{
+width:100%;
+margin-top:50px;
+}
+
+.faq-area iframe{
+width:100%;
+height:600px;  
+border:none;
+}
+.contact-section{
+padding:60px 20px;
+text-align:center;
+background:#f9fbf9;
+}
+
+.contact-card{
+background:#ffffff;
+border:2px solid #e0e0e0;
+border-radius:15px;
+padding:40px;
+max-width:600px;
+margin:auto;
+box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+.contact-card h3{
+color:#2d5a27;
+font-size:1.8rem;
+margin-bottom:10px;
+}
+
+.contact-card p{
+color:#666;
+margin-bottom:25px;
+}
+
+.btn-contact{
+background:#2d5a27;
+color:white;
+border:none;
+padding:12px 40px;
+border-radius:25px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.btn-contact:hover{
+background:#39a42d;
+}
+
+.cta{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.cta span{
+color:#ffc107;
+}
+
+.cta button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:25px;
+background:#ffc107;
+font-weight:bold;
+cursor:pointer;
+}
+
+.cta button:hover{
+background:#ffb300;
+}
+
+.btn-outline{
+display:inline-block;
+background:#2e7d32;
+color:white;
+padding:12px 25px;
+border-radius:25px;
+text-decoration:none;
+margin-left:10px;
+transition:0.3s;
+}
+
+.btn-outline:hover{
+background:#1b5e20;
+transform:scale(1.05);
+}
+
+footer{
+background:#ffffff;
+color:#bee3c4;
+padding:20px 50px;
+}
+
+.footer-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.footer-logo{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.footer-logo img{
+width:50px;
+}
+
+.footer-logo h3{
+display:flex;
+gap:2px;
+font-weight:600;
+}
+
+.footer-logo .green{ color:#025823; }
+.footer-logo .earth{ color:#ffd54f; }
+
+.footer-links{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.footer-links a{
+color: #279b3b;
+text-decoration:none;
+transition:0.3s;
+}
+
+.footer-links a:hover{
+color:#013816;
+}
+
+.footer-stats{
+display:flex;
+align-items:center;
+gap:8px;
+font-size:14px;
+color:#e0e0e0;
+}
+
+.footer-icon{
+width:16px;
+height:16px;
+}
+
+.footer-social{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.footer-social img{
+width:24px;
+height:24px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.footer-social img:hover{
+transform:scale(1.15);
+}
+
+.footer-bottom{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding-top:10px;
+}
+
+.footer-bottom p{
+font-size:0.85rem;
+color: #279b3b;
+margin:0;
+}
+
+@media(max-width:768px){
+
+.navbar{
+padding:15px 20px;
+}
+
+.nav-links{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:6px;
+}
+
+.nav-links a{
+margin:3px;
+padding:6px 12px;
+font-size:14px;
+}
+
+.hero{
+padding:120px 20px 90px;
+text-align:center;
+}
+
+.hero h1{
+font-size:26px;
+}
+
+.hero p{
+font-size:14px;
+}
+
+.donate-section{
+padding:25px 15px;
+margin-top:-60px;
+}
+
+.donate-grid{
+grid-template-columns:1fr;
+gap:20px;
+}
+
+.form-row{
+flex-direction:column;
+gap:10px;
+}
+
+input{
+padding:11px;
+font-size:14px;
+}
+
+.btn-group{
+flex-direction:column;
+gap:10px;
+}
+
+.back-btn{
+max-width:100%;
+width:100%;
+}
+
+.donate-submit{
+width:100%;
+}
+
+.order-summary{
+width:100%;
+}
+
+.secure-info{
+flex-direction:column;
+align-items:center;
+gap:5px;
+text-align:center;
+}
+
+.faq{
+padding:0 15px;
+}
+
+.contact-card{
+padding:25px;
+}
+
+.cta{
+padding:60px 15px;
+}
+
+footer{
+padding:20px;
+}
+
+.footer-container{
+flex-direction:column;
+text-align:center;
+gap:15px;
+}
+
+.footer-links{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.footer-bottom{
+flex-direction:column;
+gap:8px;
+text-align:center;
+}
+
+}
+
+.menu-toggle{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+@media(max-width:768px){
+
+.menu-toggle{
+display:block;
+}
+
+.nav-links{
+display:none;
+flex-direction:column;
+width:100%;
+background:white;
+position:absolute;
+top:70px;
+left:0;
+}
+
+.nav-links a{
+color:#2d5a27;
+padding:12px;
+border-bottom:1px solid #eee;
+}
+
+.nav-links.show{
+display:flex;
+}
+
+}
+
+.menu-toggle{
+display:none;
+font-size:26px;
+cursor:pointer;
+}
+
+
+@media(max-width:768px){
+
+.menu-toggle{
+display:block;
+color:white;
+}
+
+.navbar.scrolled .menu-toggle{
+color:#2d5a27;
+}
+
+}
+
+
+@media(max-width:768px){
+
+.container,
+.donate-grid,
+.blog-container{
+flex-direction:column;
+}
+
+}
